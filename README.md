@@ -2,8 +2,6 @@
 
 Upload your resume. Paste a job description. Get a match score, a rewritten summary, a full cover letter, and your top skill gaps — in seconds.
 
-> **Resume bullet point:** Built a full-stack AI web app using FastAPI and React that orchestrates a single Claude API call to simultaneously score resume-job alignment, rewrite the candidate's summary, generate a personalized cover letter, and surface the top 5 skill gaps with actionable learning paths.
-
 ---
 
 ## What It Does
